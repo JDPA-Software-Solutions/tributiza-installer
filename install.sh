@@ -12,8 +12,8 @@
 #   ./install.sh --version v1.0.0 --domain api.yourdomain.com --install-docker --non-interactive
 set -euo pipefail
 
-REPO="JDPinillaa/tributiza"
-GITHUB_USER="${GITHUB_USER:-JDPinillaa}"
+REPO="JDPA-Software-Solutions/tributiza"
+GITHUB_USER="${GITHUB_USER:-x-access-token}"
 INSTALL_DIR="/opt/tributiza"
 SYMLINK_PATH="/usr/local/bin/tributiza-ops"
 VERSION=""
@@ -55,8 +55,8 @@ Options:
   --http-port <port>     Host HTTP port for Caddy (default: 80).
   --https-port <port>    Host HTTPS port for Caddy (default: 443).
   --install-dir <dir>    Target deployment directory (default: /opt/tributiza).
-  --repo <owner/name>    GitHub repository (default: JDPinillaa/tributiza).
-  --github-user <user>   GitHub username for ghcr.io login (default: JDPinillaa).
+  --repo <owner/name>    GitHub repository (default: JDPA-Software-Solutions/tributiza).
+  --github-user <user>   GitHub username for ghcr.io login (default: x-access-token).
   --bundle <tar.gz>      Install from a local deployment tarball (offline/VM testing).
   --checksums <file>     Optional SHA256SUMS.txt to verify --bundle against.
   --install-docker       Install Docker Engine + Compose v2 on Ubuntu/Debian.
