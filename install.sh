@@ -3,7 +3,7 @@
 #
 # Installs only deployment artifacts into /opt/tributiza (no Python source code
 # or git clone), verifies SHA-256 checksums, logs into ghcr.io when pulling
-# private images, exposes `tributiza-ops` globally, and runs setup.sh.
+# private images, exposes `tributiza` globally, and runs setup.sh.
 #
 # Usage:
 #   bash install.sh
@@ -15,7 +15,7 @@ set -euo pipefail
 REPO="JDPA-Software-Solutions/tributiza"
 GITHUB_USER="${GITHUB_USER:-x-access-token}"
 INSTALL_DIR="/opt/tributiza"
-SYMLINK_PATH="/usr/local/bin/tributiza-ops"
+SYMLINK_PATH="/usr/local/bin/tributiza"
 VERSION=""
 DOMAIN=""
 PUBLIC_URL=""
@@ -61,7 +61,7 @@ Options:
   --checksums <file>     Optional SHA256SUMS.txt to verify --bundle against.
   --install-docker       Install Docker Engine + Compose v2 on Ubuntu/Debian.
   --non-interactive      Disable interactive prompts (fail fast on missing inputs).
-  --no-symlink           Do not create /usr/local/bin/tributiza-ops.
+  --no-symlink           Do not create /usr/local/bin/tributiza.
   --no-pull              Skip `docker compose pull` (for local preloaded images).
   --skip-verify          Skip post-startup HTTPS/API health verification.
   -h, --help             Show this help message.

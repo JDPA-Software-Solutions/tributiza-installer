@@ -18,12 +18,14 @@ El instalador solicitará de forma interactiva:
 2. **Dominio de la API** (por ejemplo `api.tudominio.com`, o `Enter` para usar `localhost` en pruebas locales).
 3. **Instalación de Docker Engine** (si aún no está instalado en Ubuntu/Debian).
 
-Al finalizar, el sistema queda instalado en `/opt/tributiza` con el comando global `tributiza-ops`:
+Al finalizar, el sistema queda instalado en `/opt/tributiza` con el comando global `tributiza`:
 
 ```bash
-tributiza-ops status
-tributiza-ops pipeline
-tributiza-ops backup
+tributiza --version
+tributiza estado
+tributiza ejecutar
+tributiza respaldo
+tributiza actualizar --comprobar
 ```
 
 ## Instalación automatizada (sin prompts)
@@ -32,4 +34,18 @@ tributiza-ops backup
 curl -fsSL https://raw.githubusercontent.com/JDPA-Software-Solutions/tributiza-installer/main/install.sh -o install.sh
 export GH_TOKEN="<tu-token-de-acceso>"
 bash install.sh --domain api.tudominio.com --install-docker --non-interactive
+```
+
+## Actualización desde una versión previa
+
+Si el servidor ya tiene `tributiza` instalado (a partir de `v0.1.0-rc.4`):
+
+```bash
+tributiza actualizar
+```
+
+Si el servidor tiene una versión anterior (con `tributiza-ops`), ejecutá nuevamente el instalador sobre `/opt/tributiza` para migrar al comando global `tributiza`:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/JDPA-Software-Solutions/tributiza-installer/main/install.sh -o install.sh && bash install.sh
 ```
