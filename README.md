@@ -44,7 +44,7 @@ Si el servidor ya tiene `tributiza` instalado (a partir de `v0.1.0-rc.4`):
 tributiza actualizar
 ```
 
-Si el servidor tiene una versión anterior (con `tributiza-ops`), ejecutá nuevamente el instalador sobre `/opt/tributiza` para migrar al comando global `tributiza`:
+Si el servidor tiene una versión anterior (con `tributiza-ops`), ejecuta nuevamente el instalador sobre `/opt/tributiza` para migrar al comando global `tributiza`:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/JDPA-Software-Solutions/tributiza-installer/main/install.sh -o install.sh && bash install.sh
